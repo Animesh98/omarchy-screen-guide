@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "animesh.assist",
+  "name": "Assist",
+  "version": "1.0.0",
+  "author": "animesh",
+  "description": "Ask Claude about part of the screen, or rewrite selected text in place",
+  "kinds": ["service"],
+  "entryPoints": { "service": "Service.qml" }
+}
