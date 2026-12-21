@@ -28,3 +28,16 @@ The plugin lives in `~/.config/omarchy/plugins/animesh.assist`.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Install
+
+1. Clone the repo into your Omarchy config plugins folder: ~/.config/omarchy/plugins/animesh.assist
+2. Restart Omarchy or reload Hyprland.
+3. Press Super + H to open the guide.
+
+## Privacy
+
+The guide sends screenshots of your screen to Claude to decide the next step. It only acts on what you ask, and it asks before anything risky such as sending, deleting or paying.
+
+Session logs are kept locally in the plugin folder so you can review past steps.
